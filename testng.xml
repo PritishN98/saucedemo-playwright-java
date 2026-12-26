@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Playwright Suite">
+    <test name="E-Commerce Regression">
+        <classes>
+            <class name="tests.LoginAndSortTest"/>
+            <class name="tests.PurchaseFlowTest"/>
+        </classes>
+    </test>
+</suite>
